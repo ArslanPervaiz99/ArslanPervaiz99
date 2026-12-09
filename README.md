@@ -28,13 +28,7 @@
 
 ---
 
-## 🛠️ Languages & Technologies
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,git,github,postman,figma" />
-
-</div>
 
 ---
 

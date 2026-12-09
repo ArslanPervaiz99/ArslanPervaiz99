@@ -43,22 +43,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ArslanPervaiz99&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArslanPervaiz99&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ArslanPervaiz99&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
 ## 🏆 GitHub Trophies
 
 <div align="center">

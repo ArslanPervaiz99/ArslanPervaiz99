@@ -45,10 +45,14 @@
     </td>
     <td align="center" width="50%">
       <h3>⚡ State Management</h3>
-      <img src="https://img.shields.io/badge/BLoC-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Provider-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-      <img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge" />
-      <p>BLoC • Provider • GetX</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/BLoC-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+        <img src="https://img.shields.io/badge/Riverpod-00B4AB?style=for-the-badge&logo=dart&logoColor=white" />
+        <img src="https://img.shields.io/badge/Provider-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+      </p>
+      <p align="center">
+        BLoC • Riverpod • Provider
+      </p>
     </td>
   </tr>
 

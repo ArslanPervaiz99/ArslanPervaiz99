@@ -41,7 +41,7 @@
     height="48"
     style="border-radius: 12px;"
   />
-      <p>Flutter • Dart • Android • iOS</p>
+      <p>Flutter • Dart • iOS • Android  </p>
     </td>
     <td align="center" width="50%">
       <h3>⚡ State Management</h3>

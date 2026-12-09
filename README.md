@@ -1,5 +1,44 @@
-  # 💫 About Me:
-I’m a Software Engineer and Flutter App Developer with 2 years of experience building real-world mobile applications, business software, and digital products.<br><br>I focus on creating clean, scalable, user-focused solutions using Flutter, Dart, Firebase, REST APIs.
+Hi, I'm Arslan Pervaiz 👋
+Software Engineer | Flutter Mobile App Developer | 2+ Years of Experience
+
+🚀 Passionate Software Engineer specializing in Flutter mobile application development. I love building beautiful, scalable, and high-performance mobile applications.
+
+👨‍💻 About Me
+💼 2+ Years of Professional Development Experience
+📱 Specialized in Flutter & Dart
+🔥 Firebase & REST API Integration
+🧩 State Management: BLoC, Provider & GetX
+🎨 Creating Beautiful and Responsive UI
+🚀 Focused on scalable and maintainable applications
+🌱 Always learning and exploring new technologies
+🛠️ Tech Stack
+
+Languages & Frameworks
+
+!Dart !Flutter
+
+Backend & Database
+
+!Firebase !SQLite
+
+Tools & Technologies
+
+!Git !GitHub !Postman
+
+📊 GitHub Statistics
+
+!GitHub Stats
+
+!Top Languages
+
+!GitHub Streak
+
+🤝 Connect With Me
+🐙 GitHub: @ArslanPervaiz99
+💼 LinkedIn: Add your LinkedIn URL
+📧 Email: Add your professional email
+
+⭐ Passionate about transforming ideas into impactful mobile experiences.
 
 
 ## 🌐 Socials:

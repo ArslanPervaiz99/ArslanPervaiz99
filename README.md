@@ -33,14 +33,10 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      
-<h3>📱 Mobile Development</h3>
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,apple" />
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-
-<p>Flutter • Dart • Android • iOS</p>
-
+      <h3>📱 Mobile Development</h3>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,apple" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+      <p>Flutter • Dart • Android • iOS</p>
     </td>
     <td align="center" width="50%">
       <h3>⚡ State Management</h3>

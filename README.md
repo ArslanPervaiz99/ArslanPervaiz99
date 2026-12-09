@@ -1,46 +1,113 @@
-Hi, I'm Arslan Pervaiz 👋
-Software Engineer | Flutter Mobile App Developer | 2+ Years of Experience
 
-🚀 Passionate Software Engineer specializing in Flutter mobile application development. I love building beautiful, scalable, and high-performance mobile applications.
+<div align="center">
 
-👨‍💻 About Me
-💼 2+ Years of Professional Development Experience
-📱 Specialized in Flutter & Dart
-🔥 Firebase & REST API Integration
-🧩 State Management: BLoC, Provider & GetX
-🎨 Creating Beautiful and Responsive UI
-🚀 Focused on scalable and maintainable applications
-🌱 Always learning and exploring new technologies
-🛠️ Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=200&section=header&text=Arslan%20Pervaiz&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Software%20Engineer&descAlignY=55&descSize=18" width="100%" />
 
-Languages & Frameworks
+# 👋 Hi, I'm Arslan Pervaiz
 
-!Dart !Flutter
+### 💻 Software Engineer | Flutter Mobile App Developer
 
-Backend & Database
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Flutter+Mobile+App+Developer;Software+Engineer;Building+Beautiful+Mobile+Apps;2%2B+Years+of+Experience" />
 
-!Firebase !SQLite
+<p>
+  <img src="https://komarev.com/ghpvc/?username=ArslanPervaiz99&label=Profile%20Views&color=00C9A7&style=for-the-badge" />
+</p>
 
-Tools & Technologies
+</div>
 
-!Git !GitHub !Postman
+---
 
-📊 GitHub Statistics
+## 🚀 About Me
 
-!GitHub Stats
+- 💼 Software Engineer with 2+ years of experience.
+- 📱 Specialized in Flutter Mobile Application Development.
+- 🎯 Passionate about creating beautiful and scalable applications.
+- 🔥 Experienced in Firebase and REST API integration.
+- 🧩 Interested in clean architecture and state management.
+- 🌱 Always learning new technologies.
 
-!Top Languages
+---
 
-!GitHub Streak
+## 🛠️ Languages & Technologies
 
-🤝 Connect With Me
-🐙 GitHub: @ArslanPervaiz99
-💼 LinkedIn: Add your LinkedIn URL
-📧 Email: Add your professional email
+<div align="center">
 
-⭐ Passionate about transforming ideas into impactful mobile experiences.
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,git,github,postman,figma" />
+
+</div>
+
+---
+
+## 💻 Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Language | Dart |
+| Framework | Flutter |
+| State Management | BLoC, Provider, GetX |
+| Backend | Firebase, REST API |
+| Database | Firestore, SQLite |
+| Tools | Git, GitHub, Postman |
+| IDE | Android Studio, VS Code |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ArslanPervaiz99&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArslanPervaiz99&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ArslanPervaiz99&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ArslanPervaiz99&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/ArslanPervaiz99">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+**Let's build something amazing together! 🚀**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=100&section=footer" width="100%" />
+
+</div>
 
 
+
+
+============================================================================================
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/arslanpervaiz29) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arslan-pervaiz/) 
 

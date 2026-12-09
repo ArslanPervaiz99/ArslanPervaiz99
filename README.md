@@ -35,7 +35,12 @@
     <td align="center" width="50%">
       <h3>📱 Mobile Development</h3>
       <img src="https://skillicons.dev/icons?i=flutter,dart,apple" />
-      <img src="https://cdn.simpleicons.org/android/3DDC84" width="48" height="48" />
+      <img
+    src="https://cdn.simpleicons.org/android/3DDC84"
+    width="48"
+    height="48"
+    style="border-radius: 12px;"
+  />
       <p>Flutter • Dart • Android • iOS</p>
     </td>
     <td align="center" width="50%">

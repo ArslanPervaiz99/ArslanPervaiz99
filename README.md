@@ -28,18 +28,65 @@
 
 ---
 
+<h2 align="center">💻 What I Work With</h2>
 
-## 💻 Tech Stack
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>📱 Mobile Development</h3>
+      <img src="https://skillicons.dev/icons?i=flutter,dart,android,apple" />
+      <p>Flutter • Dart • Android • iOS</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>⚡ State Management</h3>
+      <img src="https://img.shields.io/badge/BLoC-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Provider-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+      <img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge" />
+      <p>BLoC • Provider • GetX</p>
+    </td>
+  </tr>
 
-| Category | Technologies |
-|---|---|
-| Language | Dart |
-| Framework | Flutter |
-| State Management | BLoC, Provider, GetX |
-| Backend | Firebase, REST API |
-| Database | Firestore, SQLite |
-| Tools | Git, GitHub, Postman |
-| IDE | Android Studio, VS Code |
+  <tr>
+    <td align="center" width="50%">
+      <h3>🔧 Backend & APIs</h3>
+      <img src="https://skillicons.dev/icons?i=nodejs,express" />
+      <p>Node.js • Express.js • REST APIs</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>🔥 Backend Services</h3>
+      <img src="https://skillicons.dev/icons?i=firebase,supabase" />
+      <p>Firebase • Supabase</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="50%">
+      <h3>🗄️ Databases</h3>
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite" />
+      <p>PostgreSQL • MongoDB • MySQL • SQLite</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>🏗️ Architecture</h3>
+      <img src="https://img.shields.io/badge/Clean_Architecture-00A896?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/MVVM-6C63FF?style=for-the-badge" />
+      <p>Clean Architecture • MVVM</p>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="50%">
+      <h3>🛠️ Development Tools</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,postman,figma" />
+      <p>Git • GitHub • Postman • Figma</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>🚀 Deployment & DevOps</h3>
+      <img src="https://skillicons.dev/icons?i=docker,githubactions,aws" />
+      <p>Docker • GitHub Actions • Cloud Platforms</p>
+    </td>
+  </tr>
+</table>
+
 
 ---
 

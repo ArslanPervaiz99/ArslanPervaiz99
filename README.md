@@ -43,15 +43,6 @@
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ArslanPervaiz99&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
-
-</div>
-
----
 
 ## 🌐 Connect With Me
 
@@ -96,6 +87,6 @@
 ---
 [![](https://komarev.com/ghpvc/?username=ArslanPervaiz99&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
 
 

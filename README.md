@@ -9,9 +9,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=Flutter+Mobile+App+Developer;Software+Engineer;Building+Beautiful+Mobile+Apps;2%2B+Years+of+Experience" />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ArslanPervaiz99&label=Profile%20Views&color=00C9A7&style=for-the-badge" />
-</p>
 
 </div>
 
